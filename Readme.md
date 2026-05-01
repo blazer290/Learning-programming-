@@ -1,0 +1,1 @@
+i have been learning different programming languages for a while now but still seem not to ve able to do actual productive programming so i made this repo to analyse and see other people's code to increase my project handling capacity
